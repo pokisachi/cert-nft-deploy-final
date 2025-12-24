@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+asyncpg
+datasketch
+simhash
+pdfminer.six
+pypdf
+python-dotenv
+scikit-learn
+matplotlib
+seaborn
